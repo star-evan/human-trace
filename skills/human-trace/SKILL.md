@@ -2,7 +2,7 @@
 name: human-trace
 license: MIT
 metadata:
-  author: starr-evan
+  author: star-evan
   version: "0.1.0"
 description: 扫描本机 Claude Code 与 Codex 的对话记录,只取出用户亲口说过的话,给出带旁批的原话选集和犀利点评(「快点、继续、不对、我不知道」背后的人)。用户说「human trace」「扫一下我说过的话」「我在 AI 面前有多无用」「帮我看看我的人话」时使用。纯本地扫描,正文只展示。
 ---

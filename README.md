@@ -11,7 +11,7 @@
 ## 安装
 
 ```
-npx skills add starr-evan/human-trace
+npx skills add star-evan/human-trace
 ```
 
 装好后对你的 Agent 说「human trace」或「扫一下我说过的话」即可。
